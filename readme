@@ -1,0 +1,6 @@
+## instalar comandos
+1. crear una cuenta en github
+2. crear un repositorio
+3. abrir el proyecto
+
+git remote add origin https://github.com/Royerl32/aprende.git
